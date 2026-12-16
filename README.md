@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Reichelt Product API](#reichelt-product-api) | `/v2/reichelt/product` | 1 | Read one reichelt.de product URL, including article number, EAN, and the euro price. |
-| [Reichelt Search API](#reichelt-search-api) | `/v2/reichelt/search` | 1 | Search reichelt.de by keyword or category. Euro prices are rebuilt from the number, including whole-euro amounts. |
+| [Reichelt Product API](#reichelt-product-api) | `/v2/reichelt/product` | 100 | Read one reichelt.de product URL, including article number, EAN, and the euro price. |
+| [Reichelt Search API](#reichelt-search-api) | `/v2/reichelt/search` | 100 | Search reichelt.de by keyword or category. Euro prices are rebuilt from the number, including whole-euro amounts. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one reichelt.de product URL, including article number, EAN, and the euro price.
 
-`GET | POST https://api.piloterr.com/v2/reichelt/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/reichelt/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -174,7 +174,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search reichelt.de by keyword or category. Euro prices are rebuilt from the number, including whole-euro amounts.
 
-`GET | POST https://api.piloterr.com/v2/reichelt/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/reichelt/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -359,7 +359,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/reichelt/product` **1**, `/v2/reichelt/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/reichelt/product` **100**, `/v2/reichelt/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Reichelt API return?
 
